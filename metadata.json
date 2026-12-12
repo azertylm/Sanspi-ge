@@ -1,0 +1,6 @@
+{
+  "name": "SansPiège",
+  "description": "Le bouclier clair contre le démarchage, les petites cases, les faux prix et le pistage commercial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
